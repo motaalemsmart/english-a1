@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1d527a">
+<title>تعلم الإنجليزية | جميع المستويات – المتعلم الذكي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#1d527a;--blue2:#2f7fb8;--gold:#f4b400;--ink:#172b3b;--muted:#627487;--bg:#f3f7fb;--card:#fff;--line:#dce7f0;--soft:#eaf3fa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Cairo,system-ui,sans-serif;line-height:1.8}
+a{color:inherit}
+.hero{position:relative;overflow:hidden;background:linear-gradient(125deg,#174668 0%,#1d527a 55%,#347fae 100%);color:#fff;padding:54px 20px 48px}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.12);border-radius:50%;pointer-events:none}
+.hero:before{width:330px;height:330px;left:-100px;top:-180px}
+.hero:after{width:220px;height:220px;right:-90px;bottom:-145px}
+.hero-inner{max-width:1080px;margin:auto;position:relative;z-index:1}
+.kicker{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.2);border-radius:30px;padding:5px 14px;font-size:.88rem}
+h1{font-size:clamp(1.8rem,4vw,2.65rem);line-height:1.35;margin:16px 0 10px;font-weight:800}
+.hero p{max-width:700px;color:#e7f1f8;margin:0;font-size:1.05rem}
+.wrap{max-width:1080px;margin:auto;padding:30px 18px 54px}
+.intro{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:18px}
+.intro h2{font-size:1.4rem;margin:0;color:var(--blue)}
+.intro p{margin:5px 0 0;color:var(--muted)}
+.levels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.level{position:relative;display:flex;flex-direction:column;min-height:220px;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:20px;text-decoration:none;box-shadow:0 5px 18px rgba(27,69,100,.045);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.level.active{border:2px solid var(--gold);background:linear-gradient(180deg,#fff 0%,#fffdf6 100%)}
+.level.active:hover{transform:translateY(-4px);box-shadow:0 12px 26px rgba(27,69,100,.12)}
+.level.disabled{opacity:.78}
+.level-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.code{font-size:1.65rem;font-weight:800;color:var(--blue);letter-spacing:.3px}
+.state{font-size:.76rem;font-weight:700;padding:4px 10px;border-radius:30px;background:#fff4cf;color:#805b00;white-space:nowrap}
+.disabled .state{background:#edf1f5;color:#697989}
+.level h3{font-size:1.1rem;margin:12px 0 3px}
+.level p{color:var(--muted);font-size:.9rem;margin:0 0 18px}
+.action{margin-top:auto;display:flex;align-items:center;justify-content:space-between;color:var(--blue);font-weight:700;font-size:.92rem}
+.disabled .action{color:#82909c}
+.arrow{font-size:1.2rem}
+.tip{margin-top:24px;padding:16px 18px;border-right:4px solid var(--gold);background:#fff;border-radius:12px;color:var(--muted);font-size:.92rem}
+footer{text-align:center;color:#748596;padding:20px 14px 28px;font-size:.85rem}
+@media(max-width:760px){.levels{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:42px 18px}.intro{display:block}}
+@media(max-width:480px){.levels{grid-template-columns:1fr}.level{min-height:185px}.wrap{padding-inline:14px}}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="hero-inner">
+  <span class="kicker">✦ أكاديمية المتعلم الذكي</span>
+  <h1>ابدأ رحلتك في تعلم اللغة الإنجليزية</h1>
+  <p>اختر المستوى الذي يناسبك، وانتقل إلى وحدات تعليمية تفاعلية تجمع بين المفردات والقواعد والاستماع والقراءة والمحادثة والتدريب العملي.</p>
+ </div>
+</header>
+<main class="wrap">
+ <section aria-labelledby="levels-title">
+  <div class="intro">
+   <div><h2 id="levels-title">اختر مستواك التعليمي</h2><p>ابدأ من المستوى المناسب لك، وتقدم خطوة بخطوة.</p></div>
+  </div>
+  <div class="levels">
+   <a class="level active" href="./units.html" aria-label="الدخول إلى المستوى A1">
+    <div class="level-top"><span class="code">A1</span><span class="state">متاح الآن</span></div>
+    <h3>المستوى المبتدئ</h3><p>أساسيات اللغة الإنجليزية والتواصل في المواقف اليومية.</p>
+    <div class="action"><span>استكشف الوحدات التفاعلية</span><span class="arrow">←</span></div>
+   </a>
+   <div class="level disabled" aria-disabled="true"><div class="level-top"><span class="code">A2</span><span class="state">قريبًا</span></div><h3>ما قبل المتوسط</h3><p>توسيع المفردات والتعبير عن المواقف اليومية بثقة أكبر.</p><div class="action"><span>سيُتاح قريبًا</span><span class="arrow">•</span></div></div>
+   <div class="level disabled" aria-disabled="true"><div class="level-top"><span class="code">B1</span><span class="state">قريبًا</span></div><h3>المتوسط</h3><p>التواصل باستقلالية وفهم الموضوعات المألوفة.</p><div class="action"><span>سيُتاح قريبًا</span><span class="arrow">•</span></div></div>
+   <div class="level disabled" aria-disabled="true"><div class="level-top"><span class="code">B2</span><span class="state">قريبًا</span></div><h3>فوق المتوسط</h3><p>تطوير الطلاقة وفهم النصوص والنقاشات الأكثر تنوعًا.</p><div class="action"><span>سيُتاح قريبًا</span><span class="arrow">•</span></div></div>
+   <div class="level disabled" aria-disabled="true"><div class="level-top"><span class="code">C1</span><span class="state">قريبًا</span></div><h3>المتقدم</h3><p>استخدام اللغة بمرونة في الدراسة والعمل والمواقف المعقدة.</p><div class="action"><span>سيُتاح قريبًا</span><span class="arrow">•</span></div></div>
+   <div class="level disabled" aria-disabled="true"><div class="level-top"><span class="code">C2</span><span class="state">قريبًا</span></div><h3>الإتقان</h3><p>فهم دقيق وتعبير متقدم قريب من مستوى المتحدث المتمكن.</p><div class="action"><span>سيُتاح قريبًا</span><span class="arrow">•</span></div></div>
+  </div>
+ </section>
+ <aside class="tip">نصيحة: إذا كنت تبدأ من الصفر، فابدأ بالمستوى A1. يمكنك اختيار أي وحدة من وحداته والعودة إلى صفحة المستوى في أي وقت.</aside>
+</main>
+<footer>المتعلم الذكي · نتعلم بذكاء، ونتقدم بثقة</footer>
+</body>
+</html>
