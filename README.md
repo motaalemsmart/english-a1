@@ -1,10 +1,29 @@
-# المتعلم الذكي – الوحدة 1 (A1) تفاعلية
+# المتعلم الذكي — المستوى الأول A1 التفاعلي
 
-ملف واحد `index.html` بلا مكتبات خارجية (الخط فقط من Google Fonts ويعمل بدونه).
+تم تجهيز المستوى الأول في 12 وحدة تفاعلية مستقلة، مع الحفاظ على التصميم الأساسي للوحدة الأولى: Cairo، ألوان الأزرق والذهبي، البطاقات، اختبارات المفردات والقواعد، ترتيب الجمل، القراءة والاستماع، تصحيح الأخطاء، وتدريب المحادثة.
 
-## الرفع على GitHub Pages (مجاناً)
-1. أنشئ حساباً على github.com ثم New repository، سمّه مثلاً `english-a1` واجعله Public.
-2. اضغط "uploading an existing file" وارفع `index.html` ثم Commit changes.
-3. من Settings ← Pages ← Source: "Deploy from a branch" ← Branch: main و Folder: /(root) ← Save.
-4. بعد دقيقة أو اثنتين يظهر الرابط: https://اسم-حسابك.github.io/english-a1/
-5. أرسل لي الرابط لأضيف زراً في صفحة A1 يفتح التمارين.
+## فهرس الوحدات
+- [عرض جميع وحدات A1 التفاعلية](https://salehjor962.github.io/english-a1/units.html)
+- [الوحدة 1: التحيات والتعارف](https://salehjor962.github.io/english-a1/)
+- [الوحدة 2: الأرقام والعمر والبيانات الشخصية](https://salehjor962.github.io/english-a1/unit-02.html)
+- [الوحدة 3: العائلة ووصف الأشخاص](https://salehjor962.github.io/english-a1/unit-03.html)
+- [الوحدة 4: الأيام والوقت والروتين اليومي](https://salehjor962.github.io/english-a1/unit-04.html)
+- [الوحدة 5: المنزل والغرف والأثاث](https://salehjor962.github.io/english-a1/unit-05.html)
+- [الوحدة 6: الطعام والشراب والطلبات](https://salehjor962.github.io/english-a1/unit-06.html)
+- [الوحدة 7: الأماكن والاتجاهات والمواصلات](https://salehjor962.github.io/english-a1/unit-07.html)
+- [الوحدة 8: التسوق والملابس والأسعار](https://salehjor962.github.io/english-a1/unit-08.html)
+- [الوحدة 9: الهوايات والأنشطة والقدرات](https://salehjor962.github.io/english-a1/unit-09.html)
+- [الوحدة 10: الطقس والفصول والملابس المناسبة](https://salehjor962.github.io/english-a1/unit-10.html)
+- [الوحدة 11: الماضي البسيط: أمس وعطلة نهاية الأسبوع](https://salehjor962.github.io/english-a1/unit-11.html)
+- [الوحدة 12: مراجعة المستوى A1 والاختبار النهائي](https://salehjor962.github.io/english-a1/unit-12.html)
+
+## خصائص التفاعل
+- بطاقات مفردات مع أمثلة ونطق عبر Speech Synthesis في المتصفح.
+- اختبارات متعددة الخيارات مع تصحيح وتفسير.
+- ترتيب كلمات لبناء الجمل.
+- حوار قراءة واستماع وأسئلة فهم.
+- تدريب تصحيح الأخطاء وموجه محادثة AI قابل للنسخ.
+- مؤشر تقدم محلي في المتصفح؛ لا تُرسل درجات الطالب إلى خادم.
+
+## النشر
+الموقع يستخدم GitHub Pages. بعد نشر الملفات، قد يستغرق تحديث الصفحات عدة دقائق.
