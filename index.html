@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الوحدة 1: التحيات والتعارف – المتعلم الذكي</title>
+<meta name="description" content="تدريبات تفاعلية للوحدة الأولى من المستوى A1: بطاقات مفردات، تمارين am/is/are، ترتيب الجمل، قراءة واستماع.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap">
+<style>
+:root{
+  --bg:#f4f8fb; --card:#ffffff; --ink:#16293a; --muted:#5a6b7a; --line:#d7e5f1;
+  --brand:#1d527a; --brand2:#2f7fb8; --soft:#eaf3fa; --gold:#f4b400; --warm:#fff7e6;
+  --ok:#1b7f4b; --okbg:#e3f5ea; --bad:#b3261e; --badbg:#fbe7e5;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0f1a24; --card:#16242f; --ink:#e8f0f6; --muted:#9db0c0; --line:#2a4153;
+  --brand:#6bb4e6; --brand2:#3d8fcb; --soft:#1b3243; --warm:#33290f;
+  --ok:#6fd49a; --okbg:#173325; --bad:#ff8a80; --badbg:#3a1b19}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Cairo",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;line-height:1.8;
+  padding-left:max(14px,env(safe-area-inset-left,0px));padding-right:max(14px,env(safe-area-inset-right,0px));padding-block:0 40px}
+.wrap{max-width:780px;margin:0 auto}
+header.hero{margin:0 -14px;padding:26px max(14px,env(safe-area-inset-right,0px)) 22px;background:linear-gradient(135deg,#1d527a,#2f7fb8);color:#fff}
+header.hero .in{max-width:780px;margin:0 auto}
+.crumb a{color:#cfe6f7;font-size:.9rem;text-decoration:none}
+h1{margin:6px 0 4px;font-size:1.6rem;line-height:1.4}
+.goal{margin:0;color:#e6f2fb}
+.bar{height:10px;background:rgba(255,255,255,.25);border-radius:99px;margin-top:14px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--gold);transition:width .4s}
+.barlbl{font-size:.85rem;color:#e6f2fb;margin-top:4px}
+nav.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);margin:0 -14px;padding:8px 14px;display:flex;gap:8px;overflow-x:auto;border-bottom:1px solid var(--line)}
+nav.tabs button{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:7px 14px;border-radius:99px;font:inherit;font-size:.92rem;cursor:pointer}
+nav.tabs button[aria-selected=true]{background:var(--brand);color:#fff;border-color:var(--brand)}
+nav.tabs button.done::after{content:" ✓";color:var(--gold)}
+nav.tabs button[aria-selected=true].done::after{color:#fff}
+button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+section.panel{display:none;padding-top:18px}
+section.panel.on{display:block}
+h2{font-size:1.25rem;margin:0 0 4px;color:var(--brand)}
+p.lead{margin:0 0 14px;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.en{direction:ltr;unicode-bidi:isolate;text-align:left;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+.btn{border:0;background:var(--brand);color:#fff;font:inherit;padding:9px 18px;border-radius:12px;cursor:pointer;font-weight:600}
+.btn.alt{background:var(--soft);color:var(--brand);border:1px solid var(--line)}
+.btn[disabled]{opacity:.5;cursor:default}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+/* flashcards */
+.fc{perspective:900px;margin:10px 0}
+.fc .face{min-height:210px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;border-radius:18px;border:1px solid var(--line);background:var(--card);cursor:pointer;width:100%;font:inherit;color:inherit}
+.fc .word{font-size:2rem;font-weight:700;direction:ltr;color:var(--brand)}
+.fc .mean{font-size:1.6rem;font-weight:700;color:var(--brand)}
+.fc .ex{margin-top:8px;color:var(--muted);direction:ltr}
+.fc .hint{margin-top:10px;font-size:.85rem;color:var(--muted)}
+.counter{color:var(--muted);font-size:.9rem}
+/* quiz */
+.q{margin:0 0 14px;padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.q .t{font-weight:600;margin:0 0 10px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}
+.opt{border:1px solid var(--line);background:var(--soft);color:var(--ink);padding:9px 12px;border-radius:12px;font:inherit;cursor:pointer;text-align:center;min-width:0;overflow-wrap:anywhere}
+.opt.en{text-align:center}
+.opt.ok{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
+.opt.no{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.opt[disabled]{cursor:default}
+.why{margin-top:8px;font-size:.92rem;color:var(--muted)}
+.score{margin:12px 0;padding:12px 14px;border-radius:14px;background:var(--warm);border:1px solid var(--line);font-weight:600}
+/* builder */
+.slot{min-height:56px;border:2px dashed var(--line);border-radius:12px;padding:8px;display:flex;flex-wrap:wrap;gap:8px;direction:ltr;align-items:center;background:var(--card)}
+.pool{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px;direction:ltr}
+.chip{border:1px solid var(--brand2);background:var(--soft);color:var(--ink);padding:6px 14px;border-radius:99px;font:inherit;cursor:pointer;font-family:system-ui,Arial,sans-serif;font-size:1.05rem}
+.chip.used{opacity:.3;pointer-events:none}
+.fb{margin-top:8px;font-weight:600}
+.fb.ok{color:var(--ok)} .fb.no{color:var(--bad)}
+/* reading */
+.read{direction:ltr;text-align:left;font-family:system-ui,Arial,sans-serif;font-size:1.05rem;line-height:2}
+.line{display:flex;gap:8px;align-items:flex-start;margin:6px 0}
+.say{flex:0 0 auto;border:1px solid var(--line);background:var(--soft);border-radius:99px;width:34px;height:34px;cursor:pointer;font-size:1rem}
+.box{margin-top:14px;padding:14px;border-radius:14px;background:var(--warm);border:1px solid var(--line)}
+.box pre{white-space:pre-wrap;direction:ltr;text-align:left;margin:8px 0;font-family:system-ui,Arial,sans-serif;font-size:.95rem}
+.note{font-size:.88rem;color:var(--muted);margin-top:10px}
+.toast{position:fixed;bottom:calc(18px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:#16293a;color:#fff;padding:10px 18px;border-radius:12px;font-size:.92rem;opacity:0;pointer-events:none;transition:opacity .25s;max-width:90vw;text-align:center}
+.toast.on{opacity:1}
+footer{margin-top:30px;text-align:center;color:var(--muted);font-size:.9rem}
+footer a{color:var(--brand)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="in">
+    <div class="crumb"><a href="https://motaalemsmart.wordpress.com/courses/english-a1/">← العودة إلى المستوى A1 في المدونة</a></div>
+    <h1>الوحدة 1: التحيات والتعارف <span class="en">(Hello!)</span></h1>
+    <p class="goal">هدف الوحدة: أستطيع أن أُحيّي شخصاً وأقدّم نفسي وأسأل عن اسمه وبلده بجمل قصيرة صحيحة.</p>
+    <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0" id="bar"><i id="barfill"></i></div>
+    <div class="barlbl" id="barlbl">أنجزت 0 من 6 تدريبات</div>
+  </div>
+</header>
+
+<div class="wrap">
+<nav class="tabs" id="tabs" role="tablist" aria-label="تدريبات الوحدة">
+  <button role="tab" data-t="cards">① البطاقات</button>
+  <button role="tab" data-t="vocab">② اختبار المفردات</button>
+  <button role="tab" data-t="grammar">③ am / is / are</button>
+  <button role="tab" data-t="build">④ رتّب الجملة</button>
+  <button role="tab" data-t="reading">⑤ اقرأ واستمع</button>
+  <button role="tab" data-t="mistakes">⑥ صحّح الخطأ</button>
+  <button role="tab" data-t="talk">⑦ حادث</button>
+</nav>
+
+<section class="panel" id="p-cards">
+  <h2>بطاقات المفردات</h2>
+  <p class="lead">اضغط على البطاقة لتقلبها، واضغط 🔊 لتسمع النطق. اقلب كل البطاقات الـ25 لتكمل هذا التدريب.</p>
+  <div class="card">
+    <div class="row" style="justify-content:space-between"><span class="counter" id="fcCount"></span><button class="btn alt" id="fcShuf">🔀 اخلط البطاقات</button></div>
+    <div class="fc"><button class="face" id="fcFace" aria-live="polite"></button></div>
+    <div class="row" style="justify-content:center">
+      <button class="btn alt" id="fcPrev">→ السابقة</button>
+      <button class="btn alt" id="fcSay">🔊 استمع</button>
+      <button class="btn" id="fcNext">التالية ←</button>
+    </div>
+  </div>
+</section>
+
+<section class="panel" id="p-vocab">
+  <h2>اختبار المفردات</h2>
+  <p class="lead">اختر المعنى الصحيح لكل كلمة. تتغير الأسئلة في كل جولة.</p>
+  <div id="vocabQ"></div>
+  <div class="row"><button class="btn alt" id="vocabNew">🔄 جولة جديدة</button></div>
+</section>
+
+<section class="panel" id="p-grammar">
+  <h2>فعل الكينونة: am / is / are</h2>
+  <p class="lead">مع الضمائر نستخدم:</p>
+  <div class="card en" style="margin-bottom:14px;line-height:2">
+    <div><strong>I</strong> → am</div>
+    <div><strong>he / she / it</strong> → is</div>
+    <div><strong>we / you / they</strong> → are</div>
+  </div>
+  <p class="lead">وفي السؤال نقدّم الفعل على الفاعل، مثل: <span class="en" dir="ltr">Are you from Egypt?</span></p>
+  <div id="grammarQ"></div>
+</section>
+
+<section class="panel" id="p-build">
+  <h2>رتّب الجملة</h2>
+  <p class="lead">اضغط الكلمات بالترتيب الصحيح لتكوّن جملة، ثم اضغط «تحقق». اضغط كلمة في الأعلى لإزالتها.</p>
+  <div id="buildArea"></div>
+</section>
+
+<section class="panel" id="p-reading">
+  <h2>اقرأ واستمع</h2>
+  <p class="lead">استمع للمحادثة أولاً دون النظر إلى النص إن استطعت، ثم اقرأ وأجب.</p>
+  <div class="card">
+    <div class="row" style="margin-bottom:8px"><button class="btn" id="playAll">▶ استمع للمحادثة كاملة</button><button class="btn alt" id="stopAll">⏹ إيقاف</button></div>
+    <div class="read" id="readText"></div>
+    <p class="note">الصوت يأتي من متصفحك، وتختلف جودته من جهاز لآخر. إن لم يعمل الصوت فجرّب متصفحاً آخر.</p>
+  </div>
+  <h2 style="margin-top:20px">أسئلة الفهم</h2>
+  <div id="readQ"></div>
+</section>
+
+<section class="panel" id="p-mistakes">
+  <h2>صحّح الخطأ</h2>
+  <p class="lead">هذه أخطاء يقع فيها الناطقون بالعربية كثيراً. اختر الجملة الصحيحة.</p>
+  <div id="mistakesQ"></div>
+</section>
+
+<section class="panel" id="p-talk">
+  <h2>حادث ذكاءً اصطناعياً</h2>
+  <p class="lead">أفضل تدريب على التحدث أن تحاور أحداً. انسخ الأمر التالي وألصقه في ChatGPT أو Claude أو Gemini.</p>
+  <div class="card">
+    <div class="box" style="margin-top:0">
+      <strong>الأمر الجاهز:</strong>
+      <pre id="prompt">Act as my English friend. I am an A1 learner. Let's practice greetings and introductions only. Speak in very short, simple sentences. Ask me one question at a time (name, country, city, age, job or study). After my answer, correct my mistake in one line, then ask the next question. After 6 questions, give me a short summary of my mistakes in simple Arabic.</pre>
+      <div class="row"><button class="btn" id="copyPrompt">نسخ الأمر</button></div>
+    </div>
+    <p class="note">مشروع الوحدة: اكتب خمس جمل تعرّف فيها بنفسك (الاسم، البلد، المدينة، العمر، المهنة أو الدراسة)، ثم سجّل صوتك وأنت تقرؤها.</p>
+  </div>
+</section>
+
+<footer>
+  <p>جزء من <a href="https://motaalemsmart.wordpress.com/english/">تعلّم الإنجليزية</a> في مدونة المتعلم الذكي. التقدم محفوظ في متصفحك فقط. <button class="btn alt" id="reset" style="padding:4px 12px;font-size:.85rem">مسح تقدمي</button></p>
+</footer>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+"use strict";
+var $=function(s){return document.querySelector(s)};
+var store={
+  get:function(k){try{return JSON.parse(localStorage.getItem("u1:"+k))}catch(e){return null}},
+  set:function(k,v){try{localStorage.setItem("u1:"+k,JSON.stringify(v))}catch(e){}},
+  clear:function(){try{Object.keys(localStorage).filter(function(k){return k.indexOf("u1:")===0}).forEach(function(k){localStorage.removeItem(k)})}catch(e){}}
+};
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function toast(m){var t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(toast.h);toast.h=setTimeout(function(){t.classList.remove("on")},2600)}
+function speak(text){
+  if(!("speechSynthesis" in window)){toast("متصفحك لا يدعم النطق الصوتي");return}
+  try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(text);u.lang="en-US";u.rate=.85;speechSynthesis.speak(u)}catch(e){toast("تعذّر تشغيل الصوت")}
+}
+function el(tag,cls,html){var e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e}
+
+/* ---------- progress ---------- */
+var SECTIONS=["cards","vocab","grammar","build","reading","mistakes"];
+var done=store.get("done")||{};
+function paint(){
+  var n=0;
+  SECTIONS.forEach(function(s){
+    var b=document.querySelector('[data-t="'+s+'"]');
+    if(done[s]){n++;b.classList.add("done")}else{b.classList.remove("done")}
+  });
+  $("#barfill").style.width=(n/SECTIONS.length*100)+"%";
+  $("#bar").setAttribute("aria-valuenow",n);
+  $("#barlbl").textContent=n===SECTIONS.length?"🎉 أنهيت كل تدريبات الوحدة! انتقل إلى الوحدة 2.":"أنجزت "+n+" من 6 تدريبات";
+}
+function complete(s){if(!done[s]){done[s]=true;store.set("done",done);paint();toast("✓ أنجزت هذا التدريب")}}
+
+/* ---------- tabs ---------- */
+function show(t){
+  document.querySelectorAll("section.panel").forEach(function(p){p.classList.toggle("on",p.id==="p-"+t)});
+  document.querySelectorAll("#tabs button").forEach(function(b){b.setAttribute("aria-selected",b.dataset.t===t?"true":"false")});
+  try{history.replaceState(null,"","#"+t)}catch(e){}
+  window.scrollTo(0,0);
+}
+document.querySelectorAll("#tabs button").forEach(function(b){b.addEventListener("click",function(){show(b.dataset.t)})});
+
+/* ---------- data ---------- */
+var VOCAB=[
+["hello / hi","مرحباً","Hello, Sara!"],["good morning","صباح الخير","Good morning, Ali."],["good afternoon","مساء الخير (بعد الظهر)","Good afternoon, Mr Omar."],
+["good evening","مساء الخير (مساءً)","Good evening, everyone."],["good night","تصبح على خير","Good night, Mum."],["goodbye / bye","مع السلامة","Goodbye, see you!"],
+["see you","أراك لاحقاً","See you tomorrow."],["please","من فضلك","Sit down, please."],["thank you / thanks","شكراً","Thank you very much."],
+["sorry","آسف","Sorry, I'm late."],["excuse me","عذراً","Excuse me, where is the bank?"],["yes / no","نعم / لا","Yes, I am."],
+["name","اسم","My name is Omar."],["first name","الاسم الأول","My first name is Mona."],["last name","اسم العائلة","Her last name is Hassan."],
+["from","من (بلد)","I'm from Egypt."],["country","بلد","Which country are you from?"],["city","مدينة","Cairo is a big city."],
+["student","طالب","I'm a student."],["teacher","معلم","She's a teacher."],["friend","صديق","This is my friend."],
+["nice to meet you","تشرفت بلقائك","Nice to meet you, Sara."],["how are you?","كيف حالك؟","How are you today?"],
+["fine / good","بخير / جيد","I'm fine, thanks."],["and you?","وأنت؟","I'm good. And you?"]
+];
+
+/* ---------- generic quiz ---------- */
+function quiz(box,id,qs,onDone){
+  box.innerHTML="";
+  var answered=0,right=0;
+  var sc=el("div","score","أجب عن الأسئلة ("+qs.length+")");
+  qs.forEach(function(q,qi){
+    var d=el("div","q");
+    var t=el("p","t"+(q.en?"":""),q.q);d.appendChild(t);
+    var o=el("div","opts");
+    var why=el("div","why");why.hidden=true;
+    q.opts.forEach(function(opt,i){
+      var b=el("button","opt"+(q.enOpts?" en":""));
+      b.type="button";b.textContent=opt;
+      b.addEventListener("click",function(){
+        if(d.dataset.done)return;
+        d.dataset.done="1";answered++;
+        var ok=(i===q.a);
+        if(ok){right++;b.classList.add("ok")}else{b.classList.add("no");o.children[q.a].classList.add("ok")}
+        Array.prototype.forEach.call(o.children,function(c){c.disabled=true});
+        why.textContent=(ok?"✔ صحيح. ":"✘ ليست صحيحة. ")+(q.why||"");why.hidden=false;
+        sc.textContent="النتيجة حتى الآن: "+right+" من "+answered+" (الإجمالي "+qs.length+")";
+        if(answered===qs.length){
+          var pct=Math.round(right/qs.length*100);
+          sc.textContent="نتيجتك: "+right+" من "+qs.length+" ("+pct+"%) "+(pct>=80?"— ممتاز! 🌟":pct>=60?"— جيد، راجع الأخطاء وأعد المحاولة.":"— راجع الدرس ثم أعد المحاولة.");
+          if(pct>=60&&onDone)onDone();
+        }
+      });
+      o.appendChild(b);
+    });
+    d.appendChild(o);d.appendChild(why);box.appendChild(d);
+  });
+  box.insertBefore(sc,box.firstChild);
+}
+function q(t,opts,a,why,enOpts){return{q:t,opts:opts,a:a,why:why,enOpts:enOpts}}
+
+/* ---------- flashcards ---------- */
+var deck=VOCAB.map(function(v,i){return i}),pos=0,flipped=false,seen=store.get("seen")||{};
+function fc(){
+  var v=VOCAB[deck[pos]],f=$("#fcFace");
+  f.innerHTML=flipped
+    ?'<div class="mean">'+v[1]+'</div><div class="ex">'+v[2]+'</div><div class="hint">اضغط للعودة</div>'
+    :'<div class="word">'+v[0]+'</div><div class="hint">اضغط لتعرف المعنى</div>';
+  $("#fcCount").textContent="البطاقة "+(pos+1)+" من "+deck.length+" — قلبت "+Object.keys(seen).length+" من "+VOCAB.length;
+}
+$("#fcFace").addEventListener("click",function(){
+  flipped=!flipped;
+  if(flipped){seen[deck[pos]]=1;store.set("seen",seen);if(Object.keys(seen).length>=VOCAB.length)complete("cards")}
+  fc();
+});
+$("#fcNext").addEventListener("click",function(){pos=(pos+1)%deck.length;flipped=false;fc()});
+$("#fcPrev").addEventListener("click",function(){pos=(pos-1+deck.length)%deck.length;flipped=false;fc()});
+$("#fcSay").addEventListener("click",function(){var v=VOCAB[deck[pos]];speak(v[0].split(" / ")[0]+". "+v[2])});
+$("#fcShuf").addEventListener("click",function(){deck=shuffle(deck);pos=0;flipped=false;fc()});
+
+/* ---------- vocab quiz ---------- */
+function vocabRound(){
+  var pick=shuffle(VOCAB).slice(0,10);
+  var qs=pick.map(function(v){
+    var wrong=shuffle(VOCAB.filter(function(x){return x[1]!==v[1]})).slice(0,3).map(function(x){return x[1]});
+    var opts=shuffle(wrong.concat([v[1]]));
+    return q("ما معنى: "+v[0]+" ؟",opts,opts.indexOf(v[1]),"مثال: "+v[2]);
+  });
+  quiz($("#vocabQ"),"vocab",qs,function(){complete("vocab")});
+  document.querySelectorAll("#vocabQ .t").forEach(function(t){t.style.direction="rtl"});
+}
+$("#vocabNew").addEventListener("click",vocabRound);
+
+/* ---------- grammar ---------- */
+var G=[
+q("I ___ a student.",["am","is","are"],0,"مع I نستخدم am.",true),
+q("She ___ from Jordan.",["am","is","are"],1,"مع he وshe وit نستخدم is.",true),
+q("We ___ friends.",["am","is","are"],2,"مع we وyou وthey نستخدم are.",true),
+q("___ you from Sudan?",["Am","Is","Are"],2,"في السؤال نقدّم الفعل: Are you from Sudan?",true),
+q("He ___ a doctor. (نفي)",["is not","are not","am not"],0,"He is not (isn't) a doctor.",true),
+q("Is she a teacher? — Yes, ___.",["she is","she are","she am"],0,"الإجابة القصيرة: Yes, she is.",true),
+q("They ___ my friends.",["is","are","am"],1,"They are my friends.",true),
+q("Where ___ you from?",["is","am","are"],2,"Where are you from?",true),
+q("كيف تقول: «اسمي أحمد»؟",["My name is Ahmed.","My name are Ahmed.","I name Ahmed."],0,"My name is Ahmed.",true),
+q("It ___ a big city.",["is","are","am"],0,"مع it نستخدم is.",true)
+];
+quiz($("#grammarQ"),"grammar",G,function(){complete("grammar")});
+document.querySelectorAll("#grammarQ .t").forEach(function(t){if(/[A-Za-z]/.test(t.textContent)&&!/[\u0600-\u06FF]/.test(t.textContent)){t.classList.add("en")}});
+
+/* ---------- builder ---------- */
+var SENT=[
+{ar:"اسمي سارة.",en:"My name is Sara"},
+{ar:"من أين أنت؟",en:"Where are you from"},
+{ar:"هو ليس طبيباً.",en:"He is not a doctor"},
+{ar:"تشرفت بلقائك.",en:"Nice to meet you"},
+{ar:"أنا من مصر.",en:"I am from Egypt"}
+];
+var builtOk={};
+function buildAll(){
+  var area=$("#buildArea");area.innerHTML="";
+  SENT.forEach(function(s,si){
+    var words=s.en.split(" "),cur=[];
+    var card=el("div","q");
+    card.appendChild(el("p","t","ترجم: "+s.ar));
+    var slot=el("div","slot");slot.setAttribute("aria-label","جملتك");
+    var pool=el("div","pool");
+    var fb=el("div","fb");
+    var order=shuffle(words.map(function(w,i){return i}));
+    var chips=[];
+    function redraw(){
+      slot.innerHTML="";
+      cur.forEach(function(i,k){
+        var c=el("button","chip");c.type="button";c.textContent=words[i];
+        c.addEventListener("click",function(){cur.splice(k,1);redraw()});slot.appendChild(c);
+      });
+      chips.forEach(function(c,k){c.classList.toggle("used",cur.indexOf(order[k])>-1)});
+    }
+    order.forEach(function(wi){
+      var c=el("button","chip");c.type="button";c.textContent=words[wi];
+      c.addEventListener("click",function(){if(cur.indexOf(wi)>-1)return;cur.push(wi);redraw();fb.textContent=""});
+      chips.push(c);pool.appendChild(c);
+    });
+    var row=el("div","row");row.style.marginTop="10px";
+    var chk=el("button","btn","تحقق");chk.type="button";
+    var rst=el("button","btn alt","إعادة");rst.type="button";
+    var snd=el("button","btn alt","🔊");snd.type="button";snd.setAttribute("aria-label","استمع للجملة الصحيحة");
+    chk.addEventListener("click",function(){
+      var got=cur.map(function(i){return words[i]}).join(" ");
+      if(cur.length!==words.length){fb.className="fb no";fb.textContent="أكمل الجملة أولاً.";return}
+      if(got===s.en){fb.className="fb ok";fb.textContent="✔ صحيحة: "+s.en+".";builtOk[si]=1;
+        if(Object.keys(builtOk).length===SENT.length)complete("build")}
+      else{fb.className="fb no";fb.textContent="✘ حاول مرة أخرى. تلميح: الجملة تبدأ بـ "+words[0]+"."}
+    });
+    rst.addEventListener("click",function(){cur=[];redraw();fb.textContent=""});
+    snd.addEventListener("click",function(){speak(s.en)});
+    row.appendChild(chk);row.appendChild(rst);row.appendChild(snd);
+    card.appendChild(slot);card.appendChild(pool);card.appendChild(row);card.appendChild(fb);
+    area.appendChild(card);
+  });
+}
+buildAll();
+
+/* ---------- reading ---------- */
+var DIA=[
+["Sara","Hello! My name is Sara. What's your name?"],
+["Omar","Hi, Sara. I'm Omar. Nice to meet you."],
+["Sara","Nice to meet you, too. Where are you from, Omar?"],
+["Omar","I'm from Sudan. I'm from Khartoum. And you?"],
+["Sara","I'm from Egypt. I'm from Cairo. I'm a student."],
+["Omar","I'm a student, too!"],
+["Sara","Great! Goodbye, Omar. See you tomorrow."],
+["Omar","Bye, Sara!"]
+];
+var rt=$("#readText");
+DIA.forEach(function(l){
+  var r=el("div","line");
+  var b=el("button","say","🔊");b.type="button";b.setAttribute("aria-label","استمع إلى السطر");
+  b.addEventListener("click",function(){speak(l[1])});
+  r.appendChild(b);r.appendChild(el("div",null,"<strong>"+l[0]+":</strong> "+l[1]));rt.appendChild(r);
+});
+var playing=false;
+function playAll(i){
+  if(!("speechSynthesis" in window)){toast("متصفحك لا يدعم النطق الصوتي");return}
+  if(i===0){speechSynthesis.cancel();playing=true}
+  if(!playing||i>=DIA.length){playing=false;return}
+  var u=new SpeechSynthesisUtterance(DIA[i][1]);u.lang="en-US";u.rate=.85;u.pitch=DIA[i][0]==="Sara"?1.15:.85;
+  u.onend=function(){playAll(i+1)};u.onerror=function(){playing=false};
+  speechSynthesis.speak(u);
+}
+$("#playAll").addEventListener("click",function(){playAll(0)});
+$("#stopAll").addEventListener("click",function(){playing=false;if("speechSynthesis" in window)speechSynthesis.cancel()});
+quiz($("#readQ"),"reading",[
+q("Where is Omar from?",["Egypt","Sudan","Jordan"],1,"Omar: I'm from Sudan. I'm from Khartoum.",true),
+q("Is Sara a teacher?",["Yes, she is.","No, she isn't. She is a student.","No, she is a doctor."],1,"Sara: I'm a student.",true),
+q("Where is Sara from?",["Cairo, Egypt","Khartoum, Sudan","Amman, Jordan"],0,"Sara: I'm from Egypt. I'm from Cairo.",true),
+q("When will they see each other?",["Tomorrow","Tonight","Never"],0,"Sara: See you tomorrow.",true)
+],function(){complete("reading")});
+
+/* ---------- mistakes ---------- */
+quiz($("#mistakesQ"),"mistakes",[
+q("اختر الجملة الصحيحة:",["I student.","I am a student."],1,"لا بد من الفعل am، والجملة الاسمية العربية لا تُترجم حرفياً.",true),
+q("اختر الجملة الصحيحة:",["I am teacher.","I am a teacher."],1,"نضع a قبل المهنة المفردة.",true),
+q("اختر الجملة الصحيحة:",["I have 20 years.","I am 20 years old."],1,"العمر بـ am لا have.",true),
+q("اختر الجملة الصحيحة:",["She am from Jordan.","She is from Jordan."],1,"مع she نستخدم is.",true),
+q("اختر الجملة الصحيحة:",["You are from Egypt?","Are you from Egypt?"],1,"في السؤال نقدّم الفعل قبل الفاعل.",true)
+],function(){complete("mistakes")});
+
+/* ---------- talk ---------- */
+$("#copyPrompt").addEventListener("click",function(){
+  var txt=$("#prompt").textContent;
+  function fallback(){var r=document.createRange();r.selectNodeContents($("#prompt"));var s=getSelection();s.removeAllRanges();s.addRange(r);toast("حدّدت النص، اضغط نسخ من جهازك")}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){toast("تم النسخ ✓")},fallback)}else{fallback()}
+});
+
+/* ---------- reset ---------- */
+$("#reset").addEventListener("click",function(){store.clear();done={};seen={};paint();fc();toast("تم مسح التقدم")});
+
+/* ---------- init ---------- */
+paint();fc();vocabRound();
+var start=(location.hash||"#cards").slice(1);
+if(["cards","vocab","grammar","build","reading","mistakes","talk"].indexOf(start)<0)start="cards";
+show(start);
+window.addEventListener("hashchange",function(){var h=location.hash.slice(1);if(document.getElementById("p-"+h))show(h)});
+})();
+</script>
+</body>
+</html>
